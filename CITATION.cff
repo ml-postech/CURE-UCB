@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "Please cite the ICLR 2027 paper if you use this software."
+title: "CURE-UCB experiments"
+type: software
+authors:
+  - family-names: Song
+    given-names: Seockbean
+  - family-names: Gan
+    given-names: Chenyu
+  - family-names: Yoon
+    given-names: Youngsik
+  - family-names: Wang
+    given-names: Siwei
+  - family-names: Chen
+    given-names: Wei
+  - family-names: Ok
+    given-names: Jungseul
+repository-code: "https://github.com/ml-postech/CURE-UCB"
+url: "https://shinebobo.github.io/CURE-UCB/"
+preferred-citation:
+  type: conference-paper
+  title: "Rising Multi-Armed Bandits with Known Horizons"
+  authors:
+    - family-names: Song
+      given-names: Seockbean
+    - family-names: Gan
+      given-names: Chenyu
+    - family-names: Yoon
+      given-names: Youngsik
+    - family-names: Wang
+      given-names: Siwei
+    - family-names: Chen
+      given-names: Wei
+    - family-names: Ok
+      given-names: Jungseul
+  conference:
+    name: "International Conference on Learning Representations"
+  year: 2027
+  url: "https://arxiv.org/abs/2602.10727"
